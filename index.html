@@ -1,90 +1,157 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Goma Dany Pika portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for an IT engineer working with VMware, AI and websites. It opens on a leopard warrior picture in tan and near-black, then shows a log analysis tool with practice cases, AI assistants, browser labs, work for associations, job history and contact links. Also known as an online CV or project showcase.">
-<meta name="description" content="Goma Dany Pika, IT engineer in Dublin: VMware support, local AI and automation, websites and documents in French and English.">
-<meta property="og:title" content="Goma Dany Pika: VMware, AI, Web"><meta property="og:description" content="Tools, labs and client work by an IT engineer in Dublin.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
-<style>
-:root{color-scheme:dark;--bg:#1c1411;--up:#2a2019;--ink:#f7f3ed;--soft:#cdbda9;--tan:#af9374;--gold:#e3c49a;--rule:#4a3a2e;--night:#17100d}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-stretch:114%;font-weight:750;line-height:1.1;margin:0;text-wrap:balance}
-h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(28px,3.4vw,42px)}h3{font-size:20px;line-height:1.25}
-p{margin:0;max-width:64ch}a{color:var(--gold);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-img{display:block;max-width:100%;height:auto}ul{margin:0;padding-left:19px}li{margin:6px 0}
-.b{padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1180px;margin:auto}.up{background:var(--up)}
-.tan{background:var(--tan);color:var(--night)}.tan a{color:var(--night)}.tan .s{color:#33241b}
-.lead{color:var(--soft);font-size:18.5px;margin-top:14px}.s{color:var(--soft);font-size:15px}
-nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:12px 0}nav a:hover{text-decoration:underline}
-.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:min(760px,92vh)}
-.say{padding:14px max(4vw,18px) 48px max(5vw,18px);display:flex;flex-direction:column;gap:32px}.say>div{margin-block:auto}
-.who{display:flex;align-items:center;gap:20px;margin-bottom:26px}.who img{width:104px;border-radius:50%;border:3px solid var(--gold);flex:none}.who p{font-size:19px;font-weight:600;color:var(--gold);line-height:1.35}
-.war{background:url(img/warrior.webp) 50% 14%/cover #8b7159}
-.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.go a{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border:2px solid var(--gold);border-radius:3px;font-weight:650;text-decoration:none}.go a.f{background:var(--gold);color:var(--night)}.tan .go a{border-color:var(--night)}
-.g3,.g2{display:grid;gap:34px clamp(24px,4vw,56px);margin-top:clamp(28px,4vw,48px)}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.g3 p,.g2 p{margin-top:8px}.shot{border:1px solid var(--rule);border-radius:6px;width:100%}
-.split{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(26px,4vw,56px);align-items:center;margin-top:clamp(28px,4vw,46px)}.split.r{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}
-.k{display:grid;gap:18px;margin:0}.k div{border-top:1px solid var(--rule);padding-top:12px}.k dt{font-size:clamp(28px,3vw,38px);font-weight:760;font-stretch:114%;line-height:1.05;color:var(--gold)}.k dd{margin:4px 0 0;color:var(--soft)}
-.case{list-style:none;padding:0;margin-top:14px}.case li{border-top:1px solid var(--rule);padding:10px 0;margin:0}
-.t{display:inline-block;font-size:14px;font-weight:600;color:var(--night);background:var(--tan);border-radius:3px;padding:1px 9px;margin-top:10px}
-.lab .shot{aspect-ratio:16/10;object-fit:cover;object-position:top;margin-bottom:16px}
-.flow{aspect-ratio:16/10;border:1px solid var(--rule);border-radius:6px;margin-bottom:16px;background:var(--night);display:grid;grid-template-rows:1fr 1fr;padding:18px;gap:12px;font-size:14px;font-weight:600}.flow div{display:flex;align-items:center;gap:8px}.flow span{flex:1;text-align:center;border:1.5px solid var(--tan);border-radius:4px;padding:10px 4px}.flow i{font-style:normal;color:var(--gold)}.flow .bad{border-style:dashed;border-color:#e08a68;color:#f3b79e}
-.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3.4fr);gap:6px 32px;padding:22px 0;border-top:1px solid var(--rule)}.job time{font-weight:650;color:var(--gold)}.job ul{margin-top:10px;max-width:68ch}
-.end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px;align-items:center}.end img{width:190px;border-radius:8px}.end li{list-style:none;margin:10px 0;overflow-wrap:anywhere}.end ul{padding:0;margin-top:20px;font-size:18px;font-weight:600}
-@media(max-width:860px){.hero,.split,.split.r,.g3,.g2,.job{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.war{height:min(118vw,620px);background-position:50% 12%}.split.r .pic{order:-1}.end{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body>
-<header class="hero"><div class="say"><nav aria-label="Sections"><a href="#loglens">LogLens</a><a href="#ai">AI</a><a href="#tutor">Study app</a><a href="#labs">Labs</a><a href="#clients">Client work</a><a href="#work">Experience</a><a href="#contact">Contact</a></nav>
-<div><div class="who"><img src="img/dany.webp" width="104" height="104" alt="Goma Dany Pika"><p>IT Engineer: VMware, AI, Web<br>Dublin, Ireland · Français / English</p></div>
-<h1>Goma Dany Pika</h1><p class="lead">I fix VMware systems, set up AI that runs on your own computers, and build websites and documents in French and English. Everything on this page is work I have made.</p>
-<div class="go"><a class="f" href="#loglens">See the projects</a><a href="https://www.linkedin.com/in/dany-vick-distel-pika-8b905b17">LinkedIn</a><a href="https://github.com/gomadanyvickdistelpika">GitHub</a></div></div></div>
-<div class="war" role="img" aria-label="A leopard warrior in bronze armour with a spear and shield"></div></header>
-<main>
-<section class="b tan" id="services"><div class="in"><h2>What I can do for you</h2><div class="g3">
-<article><h3>Fix your systems</h3><p>VMware outages, failed upgrades, expired certificates and slow or full storage, with a clear report of what went wrong.</p></article>
-<article><h3>Set up AI and automation</h3><p>AI assistants on your own PCs, and Python scripts for work your team repeats every day.</p></article>
-<article><h3>Build websites and documents</h3><p>Websites, proposals and posters in French or English, made from your own texts and photos.</p></article></div></div></section>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goma Dany Pika — Fix. Automate. Build.</title>
+    <meta
+      name="description"
+      content="Goma Dany Pika, IT engineer in Dublin: VMware support, local AI and automation, websites and documents in French and English."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Goma Dany Pika — Fix. Automate. Build." />
+    <meta
+      property="og:description"
+      content="Goma Dany Pika, IT engineer in Dublin: VMware support, local AI and automation, websites and documents in French and English."
+    />
+    <meta property="og:url" content="https://gomadanyvickdistelpika.github.io/" />
+    <meta property="og:image" content="https://gomadanyvickdistelpika.github.io/img/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    />
+    <script type="module" crossorigin src="./assets/index-DBVkbleU.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-4giXMCk5.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-Zr8ndm_u.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" id="skip-link">Skip to main content</a>
 
-<section class="b" id="loglens"><div class="in"><h2>LogLens finds the cause in thousands of log lines</h2><p class="lead">You give it the logs, the problem and the time it happened. It hides everything else and ranks what is left, with the log lines as proof.</p>
-<div class="split"><div class="pic"><img class="shot" src="img/loglens.webp" width="1360" height="850" alt="LogLens showing an expired certificate as the likely root cause of a vCenter 503 error"></div>
-<dl class="k"><div><dt>8,771 lines to 5</dt><dd>findings in this practice case. The expired certificate came first.</dd></div><div><dt>88 rules</dt><dd>63 for VMware and 25 for XCP-ng and Xen Orchestra.</dd></div><div><dt>3.5 times faster</dt><dd>after a slow search was fixed, measured on a test log of 8,192 lines.</dd></div></dl></div>
-<div class="g2"><article><h3>LogLens labs: VMware</h3><p class="s">Four practice log bundles, with the expected answers.</p><ul class="case"><li>vCenter 503 after a reboot</li><li>ESXi network memory failure after a power cut</li><li>Snapshots that filled a datastore</li><li>High-availability agent that will not install</li></ul></article>
-<article><h3>LogLens labs: XCP-ng</h3><p class="s">One invented company, six different faults.</p><ul class="case"><li>Full storage, and a lost network share</li><li>A host that restarts itself after a network failure</li><li>A full system disk, on the host and on the manager</li><li>A host that runs out of memory</li></ul></article></div>
-<div class="go"><a class="f" href="https://github.com/gomadanyvickdistelpika/loglens">LogLens on GitHub</a><a href="https://github.com/gomadanyvickdistelpika/loglens/tree/main/examples">Open the practice cases</a><a href="https://github.com/gomadanyvickdistelpika/loglens-vates">XCP-ng edition</a></div>
-<p class="s" style="margin-top:18px">Independent project, not linked to Broadcom, VMware or Vates. All logs are invented.</p></div></section>
+    <!-- Decorative 3D WebGL stage + lightweight static architectural fallback -->
+    <div class="scene-stage" id="scene-stage" aria-hidden="true">
+      <canvas id="scene-canvas" class="scene-canvas"></canvas>
+      <div class="scene-fallback" id="scene-fallback">
+        <svg class="fallback-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="bronzeGlow" cx="68%" cy="35%" r="55%">
+              <stop offset="0%" stop-color="#c89e68" stop-opacity="0.22" />
+              <stop offset="55%" stop-color="#6b4b30" stop-opacity="0.08" />
+              <stop offset="100%" stop-color="#120c09" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="circuitLine" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#e3c49a" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#9a7549" stop-opacity="0.06" />
+            </linearGradient>
+          </defs>
+          <rect width="1440" height="900" fill="url(#bronzeGlow)" />
+          <g stroke="url(#circuitLine)" stroke-width="1.2" fill="none">
+            <path d="M900 120 H1160 L1220 180 V380 L1140 460 H980" />
+            <path d="M840 240 H1080 L1130 290 V520 L1040 610 H820" />
+            <path d="M960 660 H1260 L1320 600 V240" />
+            <rect x="920" y="210" width="220" height="36" rx="4" />
+            <rect x="920" y="266" width="220" height="36" rx="4" />
+            <rect x="920" y="322" width="220" height="36" rx="4" />
+            <rect x="920" y="378" width="220" height="36" rx="4" />
+            <circle cx="1160" cy="120" r="4" fill="#e3c49a" />
+            <circle cx="1080" cy="240" r="4" fill="#e3c49a" />
+            <circle cx="980" cy="460" r="4" fill="#e3c49a" />
+            <circle cx="820" cy="610" r="4" fill="#e3c49a" />
+          </g>
+        </svg>
+      </div>
+      <div class="scene-vignette"></div>
+    </div>
 
-<section class="b up" id="ai"><div class="in"><h2>AI harnesses: one place for many AI models</h2><p class="lead">A harness is the program around an AI model. It gives the model tools, memory and limits. I have been building mine since summer 2026.</p>
-<div class="split r"><div><h3>AEGIS</h3><p style="margin-top:10px">A free AI assistant for Windows.</p><ul style="margin-top:12px"><li>Switches to the next free model when one runs out</li><li>Chat, voice, pictures, files, coding and a built-in browser</li><li>17 skills, and scheduled tasks</li><li>Asks before it changes anything</li><li>Private notes stay on your PC unless you agree to share them</li></ul><span class="t">Public test version 2.2</span>
-<div class="go"><a class="f" href="https://github.com/gomadanyvickdistelpika/freellmharness">Try AEGIS</a></div></div><div class="pic"><img class="shot" src="img/aegis.webp" width="1360" height="798" alt="The AEGIS chat window with tabs for agents, models, browser, skills and tasks" loading="lazy"></div></div>
-<div class="split"><div class="pic"><img class="shot" src="img/case-agent.webp" alt="Dany Super Agent: VMware case research, evidence first, human approved" loading="lazy"></div><div><h3>VMware case agent</h3><p style="margin-top:10px">Turns a support case into evidence, likely causes, safe checks and a rollback plan. It never calls a guess a root cause, and it removes names and emails first.</p><span class="t">Public, 36 automated tests</span><div class="go"><a class="f" href="https://github.com/gomadanyvickdistelpika/vmware-case-agent">See the code</a></div></div></div>
-<div class="g3" id="more"></div></div></section>
+    <!-- Top Navigation Header -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#hero" class="brand-mark" aria-label="Goma Dany Pika — Home">
+          <span class="brand-monogram" aria-hidden="true">GDP</span>
+          <span class="brand-text">
+            <strong>Goma Dany Pika</strong>
+            <span id="brand-tagline">Fix. Automate. Build.</span>
+          </span>
+        </a>
 
-<section class="b" id="tutor"><div class="in"><h2>A free study app that fits one child</h2><p class="lead">For families who cannot pay for a tutor. You choose the character, the colours, the school programme, the pace and how the tutor speaks.</p>
-<div class="split"><div class="pic"><img class="shot" src="img/tutor.webp" width="1360" height="850" alt="Three phone screens of Tailor-Made Tutor: the first screen with a lion, a day plan in French with a cat, and a geometry question with a robot" loading="lazy"></div>
-<dl class="k"><div><dt>322 lessons</dt><dd>272 in French for Congo-Brazzaville (CP2, BEPC and Bac D), and 50 for the Irish Junior Cycle.</dd></div><div><dt>7 buddies</dt><dd>and 8 worlds, or your child’s own drawing.</dd></div><div><dt>No account</dt><dd>and no adverts. After the first visit it works without internet.</dd></div></dl></div>
-<div class="go"><a class="f" href="https://gomadanyvickdistelpika.github.io/tailor-made-tutor/">Open the app</a><a href="https://github.com/gomadanyvickdistelpika/tailor-made-tutor#congo-brazzaville">Congo lessons</a><a href="https://github.com/gomadanyvickdistelpika/tailor-made-tutor">See the code</a></div>
-<p class="s" style="margin-top:18px">Open source, in English and French. A teacher has not reviewed the lessons yet.</p>
-<div class="split r" id="kito"><div><h3>Kito and Friends, a learning game</h3><p style="margin-top:10px">A calm browser game for first letters, numbers and patterns, with three animated-film style heroes.</p><ul style="margin-top:12px"><li>Three worlds with three levels each</li><li>A wrong answer never costs anything, and help appears after two tries</li><li>No account, no adverts and no tracking</li></ul><span class="t">Playable in the browser, in English</span>
-<div class="go"><a class="f" href="kito-and-friends/">Play the game</a></div><p class="s" style="margin-top:18px">The characters are original, made with an AI image generator.</p></div><div class="pic"><img class="shot" src="img/kito.webp" width="1360" height="850" alt="Kito, a boy hero with golden leaf wings, a smiling green T-Rex, and Maya, a girl inventor who uses a wheelchair" loading="lazy"></div></div></div></section>
+        <nav class="site-nav" id="site-nav" aria-label="Primary sections"></nav>
 
-<section class="b up" id="labs"><div class="in"><h2>Labs you can open now</h2><p class="lead">I learn by building the problem and fixing it. These are practice labs with invented companies and data.</p><div class="g2 lab" id="lablist"></div></div></section>
+        <div class="header-controls">
+          <button
+            type="button"
+            class="control-btn"
+            id="motion-toggle"
+            aria-pressed="false"
+          ></button>
+          <button
+            type="button"
+            class="control-btn lang-btn"
+            id="lang-toggle"
+            aria-label="Switch language"
+          >
+            FR
+          </button>
+          <button
+            type="button"
+            class="control-btn menu-btn"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
 
-<section class="b tan" id="clients"><div class="in"><h2>Work for associations, in French</h2><div class="g3">
-<article><h3>Website for a children’s charity in France</h3><p>Seven new pages from the client’s own texts and photos, for computer and phone.</p><p class="s">December 2026. With the client for final review.</p></article>
-<article><h3>Sustainable villages proposal, Republic of the Congo</h3><p>An illustrated proposal for housing, energy, farming and training in 10 villages over 60 months.</p><p class="s">August 2026. A proposal document.</p></article>
-<article><h3>Poster for a Europe-Congo economic forum</h3><p>The event poster, adapted for an association leader attending in Brazzaville.</p><p class="s">September 2026, for the forum in October.</p></article></div></div></section>
+      <nav class="mobile-nav-drawer" id="mobile-nav-drawer" hidden aria-label="Mobile sections"></nav>
+    </header>
 
-<section class="b" id="work"><div class="in"><h2>12 years in technical support</h2><div class="g3" style="margin-bottom:44px"><dl class="k"><div><dt>1,020</dt><dd>enterprise cases owned, March 2024 to March 2026</dd></div></dl><dl class="k"><div><dt>12+</dt><dd>Broadcom knowledge articles written, and 50+ updated</dd></div></dl><dl class="k"><div><dt>88%</dt><dd>of my cases linked to a knowledge article; the team average was 71%</dd></div></dl></div><div id="jobs"></div>
-<div class="g2"><div><h3>Skills</h3><p>VMware Cloud Foundation, vSphere, vCenter, ESXi, vSAN and NSX. Certificates and identity. Linux, Windows Server and networks. Python, PowerCLI, PowerShell and Bash.</p></div><div><h3>Languages and learning</h3><p>French (native), English (fluent), and conversational Lingala, Kikongo, Lari and Moré. Now studying cybersecurity, Azure and IBM mainframe.</p></div></div></div></section></main>
-<footer class="b up" id="contact"><div class="in end"><div><h2>Tell me what is not working</h2><p class="lead">I am available for remote jobs and short projects, for associations, public bodies and companies.</p><ul><li><a href="mailto:therealdan2015@gmail.com">therealdan2015@gmail.com</a></li><li><a href="https://www.linkedin.com/in/dany-vick-distel-pika-8b905b17">linkedin.com/in/dany-vick-distel-pika-8b905b17</a></li><li><a href="https://github.com/gomadanyvickdistelpika">github.com/gomadanyvickdistelpika</a></li></ul><p class="s" style="margin-top:22px">I build with AI coding tools, then test the result myself.</p></div><img src="img/drum.webp" alt="An African drum with a carved leopard" width="190" loading="lazy"></div></footer>
-<script>{
-const G='https://github.com/gomadanyvickdistelpika/',L='https://gomadanyvickdistelpika.github.io/',$=i=>document.getElementById(i);
-const more=[['Muntu JARVIS','A voice assistant with a face, for Windows. It answers simple questions on your own PC and asks before it acts.','Public, 176 automated tests','https://github.com/gomadanyvickdistelpika/muntu-jervis','See the code'],['MuntuDroid','An AI assistant for Android phones. It shows you its plan first, and leaves Send, Pay and Delete to you.','Public v0.3.1; demo tested on an Android emulator, real phone not yet tested','https://github.com/gomadanyvickdistelpika/MuntuDroid/releases/tag/v0.3.1','View release'],['Dany OS','A Windows app for personal knowledge, notes and AI models in one place. Private notes stay locked.','Version 1.0, private'],['DeepSeek Harness interface','A JARVIS-style screen for the DeepSeek Harness, with chat history and a control panel.','Interface built, voice still to connect'],['Hermes test pack','Twenty invented VMware cases with hidden answers. A script scores how well an AI finds the cause, and catches invented sources.','Private'],['Junior Cycle study app','A calm, game-like study app for Irish secondary school, for Android and the browser.','Being rebuilt'],['Triple Puissance','An Excel/VBA suite that generated standard incident documentation and follow-ups in 12 languages, rolled out across the service desk. I also built separate AutoIt scripts to shorten repetitive requests.','Used at work before 2022']];
-$('more').innerHTML=more.map(([n,t,s,u,l])=>`<article><h3>${n}</h3><p>${t}</p><span class="t">${s}</span>${u?`<div class="go"><a class="f" href="${u}">${l}</a></div>`:''}</article>`).join('');
-const labs=[['xcp','XCP-ng for VMware engineers','Install a simulated host, then solve six support cases by typing the real commands.',L+'xcpng-for-vmware-engineers/','Open the lab'],['soc','Security analyst case lab','Twenty incidents with raw logs. Decide to close or escalate, write the ticket and get a score.',L+'cybersecurity-portfolio/lab/','Open the lab'],['api','API and SQL support labs','Two labs of about two hours each. Fix a broken API request, and find a double card charge.',L+'support-engineer-labs/','Open the labs'],['','Health IT support lab','A small hospital on one Windows PC. It breaks in 10 ways, each with a help article and proof of the fix.',G+'health-it-support-lab','See it on GitHub']];
-const flow='<div class="flow" role="img" aria-label="A scanner sends images to the image archive. Admissions sends messages through a router to patient records."><div><span>CT scanner</span><i>→</i><span class="bad">Image archive</span></div><div><span>Admissions</span><i>→</i><span>Router</span><i>→</i><span>Patient records</span></div></div>';
-$('lablist').innerHTML=labs.map(([i,n,t,u,a])=>`<article>${i?`<img class="shot" src="img/${i}.webp" alt="Screen of the ${n}" loading="lazy">`:flow}<h3>${n}</h3><p>${t}</p><p><a href="${u}">${a}</a></p></article>`).join('');
-const jobs=[['2022 – 2026','Technical Support Engineer, P1 escalations','VMware by Broadcom, remote in Ireland. The role ended in a company-wide redundancy.',['Brought a global bank’s VMware management systems back after expired credentials had stopped them.','Got a telecom customer’s stalled Cloud Foundation 9 upgrade moving again.','Led live calls on critical outages and wrote the root-cause reports.']],['Feb – Jul 2022','Technical Support, Level 2','Concentrix, for NETGEAR, in French.',[]],['2014 – 2022','Technical Support Analyst, then Coach','CPL Integrated Services, on the Hewlett Packard Enterprise and DXC desks.',['Coached analysts on desks of 40 and then 90 people.']],['2007 – 2014','Earlier IT roles','PC maintenance in Tralee, and IT support at New Communities Partnership in Limerick.',[]]];
-$('jobs').innerHTML=jobs.map(([d,t,w,l])=>`<article class="job"><time>${d}</time><div><h3>${t}</h3><p class="s">${w}</p>${l.length?`<ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></article>`).join('');
-}</script></body></html>
+    <!-- Zone Indicator Pill (desktop side / bottom hint) -->
+    <aside class="zone-rail" id="zone-rail" aria-label="3D scene zones"></aside>
+
+    <!-- Semantic Main Content -->
+    <main id="main-content" tabindex="-1">
+      <noscript>
+        <div style="max-width: 640px; margin: 0 auto; padding: 120px 20px">
+          <h1>Goma Dany Pika</h1>
+          <p>IT engineer in Dublin: VMware support, local AI and automation, websites and documents in French and English.</p>
+          <p>This page needs JavaScript. You can also reach me here:</p>
+          <ul>
+            <li><a href="mailto:therealdan2015@gmail.com">therealdan2015@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/dany-vick-distel-pika-8b905b17">LinkedIn</a></li>
+            <li><a href="https://github.com/gomadanyvickdistelpika">GitHub</a></li>
+          </ul>
+        </div>
+      </noscript>
+    </main>
+
+    <!-- Footer / Contact -->
+    <footer class="site-footer" id="contact"></footer>
+
+    <!-- Compact Project Detail Drawer -->
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside
+      class="project-drawer"
+      id="project-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      hidden
+    >
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-eyebrow" id="drawer-eyebrow"></span>
+          <h2 class="drawer-title" id="drawer-title"></h2>
+        </div>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close details">
+          &times;
+        </button>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+    </aside>
+
+  </body>
+</html>

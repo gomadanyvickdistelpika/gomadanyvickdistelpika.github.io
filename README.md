@@ -4,4 +4,4 @@ IT engineer in Dublin: VMware, AI, Web. French and English.
 
 Live site: https://gomadanyvickdistelpika.github.io/
 
-Plain HTML and CSS, no build step.
+Built with Vite and Three.js; this repository holds the built site. The earlier plain HTML version is kept under the tag `before-3d-design`.
